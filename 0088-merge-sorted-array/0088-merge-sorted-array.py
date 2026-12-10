@@ -5,10 +5,11 @@ class Solution:
         """
         for i in range(n):
             nums1[m + i] = nums2[i]
-        lenth=m+n
+        nums1.sort()    
+        """lenth=m+n
         for i in  range(lenth):
             for j in range(i+1,lenth):
                 if nums1[i]>nums1[j]:
-                    nums1[i],nums1[j]=nums1[j],nums1[i]
+                    nums1[i],nums1[j]=nums1[j],nums1[i]"""
         print(nums1)       
         
