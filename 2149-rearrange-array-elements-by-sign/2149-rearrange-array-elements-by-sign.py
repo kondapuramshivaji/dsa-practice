@@ -10,4 +10,4 @@ class Solution:
             else:
                 ans[neg]=nums[i]
                 neg+=2
-        return ans            
+        return ans
