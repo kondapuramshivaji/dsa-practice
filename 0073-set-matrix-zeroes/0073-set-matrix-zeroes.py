@@ -19,11 +19,14 @@ class Solution:
             for j in range(1,col):
                 if matrix[0][j]==0 or matrix[i][0]==0:
                     matrix[i][j]=0
-        if rzero:
-            for j in range(col):
-                matrix[0][j]=0
+        # if rzero:
+        #     for j in range(col):
+        #         matrix[0][j]=0
         if czero:
             for i in range(row):
                 matrix[i][0]=0
+        if rzero:
+            for j in range(col):
+                matrix[0][j]=0        
         return matrix                                                       
         
