@@ -54,6 +54,7 @@
 | [0485-max-consecutive-ones](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0560-subarray-sum-equals-k) |
+| [0643-maximum-average-subarray-i](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0724-find-pivot-index) |
 | [0904-fruit-into-baskets](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0904-fruit-into-baskets) |
@@ -127,6 +128,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
+| [0643-maximum-average-subarray-i](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0992-subarrays-with-k-different-integers) |
