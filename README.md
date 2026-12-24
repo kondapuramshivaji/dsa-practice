@@ -48,6 +48,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0152-maximum-product-subarray) |
+| [0162-find-peak-element](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
@@ -148,6 +149,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0035-search-insert-position) |
+| [0162-find-peak-element](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0268-missing-number) |
