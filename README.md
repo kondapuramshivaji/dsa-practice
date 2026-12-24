@@ -22,6 +22,7 @@
 | ------- |
 | [0125-valid-palindrome](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0344-reverse-string) |
+| [0709-to-lower-case](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0709-to-lower-case) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Array
 |  |
