@@ -21,6 +21,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0412-fizz-buzz) |
@@ -92,6 +93,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0169-majority-element) |
@@ -196,6 +198,7 @@
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0268-missing-number) |
