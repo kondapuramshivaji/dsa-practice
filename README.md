@@ -195,6 +195,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0319-bulb-switcher) |
 ## Stack
 |  |
 | ------- |
@@ -203,4 +204,8 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0496-next-greater-element-i) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
