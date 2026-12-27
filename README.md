@@ -30,6 +30,7 @@
 | [0680-valid-palindrome-ii](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0709-to-lower-case) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3894-traffic-signal-color](https://github.com/kondapuramshivaji/dsa-practice/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -187,6 +188,7 @@
 | [0054-spiral-matrix](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0412-fizz-buzz) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3894-traffic-signal-color](https://github.com/kondapuramshivaji/dsa-practice/tree/master/3894-traffic-signal-color) |
 ## Union-Find
 |  |
 | ------- |
@@ -207,6 +209,7 @@
 | [0268-missing-number](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0412-fizz-buzz) |
+| [3894-traffic-signal-color](https://github.com/kondapuramshivaji/dsa-practice/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
