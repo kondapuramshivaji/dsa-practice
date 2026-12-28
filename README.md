@@ -5,6 +5,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -22,6 +23,7 @@
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0344-reverse-string) |
@@ -87,6 +89,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -222,4 +225,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0319-bulb-switcher) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
