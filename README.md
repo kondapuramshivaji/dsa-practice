@@ -66,6 +66,7 @@
 | [0238-product-of-array-except-self](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0283-move-zeroes) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0485-max-consecutive-ones](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0560-subarray-sum-equals-k) |
@@ -212,6 +213,7 @@
 | [0268-missing-number](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0412-fizz-buzz) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [3894-traffic-signal-color](https://github.com/kondapuramshivaji/dsa-practice/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
