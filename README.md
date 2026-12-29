@@ -82,6 +82,7 @@
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -127,6 +128,7 @@
 | [0169-majority-element](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0268-missing-number) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3842-toggle-light-bulbs](https://github.com/kondapuramshivaji/dsa-practice/tree/master/3842-toggle-light-bulbs) |
 ## Quicksort
 |  |
@@ -177,6 +179,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Prefix Sum
 |  |
