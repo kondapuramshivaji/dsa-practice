@@ -5,5 +5,5 @@ class Solution:
             dif=target-num
             if dif in d:
                 return [d[dif],i]
-            d[num]=i    
+            d[num]=i   
         
