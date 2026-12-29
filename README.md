@@ -19,6 +19,7 @@
 | [0344-reverse-string](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0344-reverse-string) |
 | [0647-palindromic-substrings](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0680-valid-palindrome-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String
 |  |
@@ -31,6 +32,7 @@
 | [0647-palindromic-substrings](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0709-to-lower-case) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3894-traffic-signal-color](https://github.com/kondapuramshivaji/dsa-practice/tree/master/3894-traffic-signal-color) |
 ## Array
@@ -79,6 +81,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
