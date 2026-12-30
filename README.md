@@ -33,6 +33,7 @@
 | [0680-valid-palindrome-ii](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0709-to-lower-case) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3894-traffic-signal-color](https://github.com/kondapuramshivaji/dsa-practice/tree/master/3894-traffic-signal-color) |
 ## Array
@@ -84,6 +85,7 @@
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -118,6 +120,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0992-subarrays-with-k-different-integers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3842-toggle-light-bulbs](https://github.com/kondapuramshivaji/dsa-practice/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -151,6 +154,7 @@
 | [0169-majority-element](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0229-majority-element-ii) |
 | [0992-subarrays-with-k-different-integers](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0992-subarrays-with-k-different-integers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
