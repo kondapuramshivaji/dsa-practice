@@ -180,6 +180,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
@@ -231,6 +232,7 @@
 | [0013-roman-to-integer](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0412-fizz-buzz) |
@@ -268,4 +270,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0239-sliding-window-maximum) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
