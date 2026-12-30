@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -40,6 +41,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -201,6 +203,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0680-valid-palindrome-ii](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0680-valid-palindrome-ii) |
 ## Simulation
