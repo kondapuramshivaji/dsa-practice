@@ -274,4 +274,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0069-sqrtx) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
