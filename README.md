@@ -36,6 +36,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2418-sort-the-people](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2418-sort-the-people) |
 | [3894-traffic-signal-color](https://github.com/kondapuramshivaji/dsa-practice/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
@@ -90,6 +91,7 @@
 | [2053-kth-distinct-string-in-an-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2418-sort-the-people](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2418-sort-the-people) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3842-toggle-light-bulbs](https://github.com/kondapuramshivaji/dsa-practice/tree/master/3842-toggle-light-bulbs) |
@@ -123,6 +125,7 @@
 | [0904-fruit-into-baskets](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0992-subarrays-with-k-different-integers) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2418-sort-the-people](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2418-sort-the-people) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3842-toggle-light-bulbs](https://github.com/kondapuramshivaji/dsa-practice/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -136,6 +139,7 @@
 | [0229-majority-element-ii](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0268-missing-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2418-sort-the-people](https://github.com/kondapuramshivaji/dsa-practice/tree/master/2418-sort-the-people) |
 | [3842-toggle-light-bulbs](https://github.com/kondapuramshivaji/dsa-practice/tree/master/3842-toggle-light-bulbs) |
 ## Quicksort
 |  |
