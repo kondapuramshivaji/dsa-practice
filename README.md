@@ -12,6 +12,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0125-valid-palindrome) |
@@ -51,6 +52,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0054-spiral-matrix) |
@@ -104,6 +106,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0005-longest-palindromic-substring) |
+| [0042-trapping-rain-water](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -246,10 +249,12 @@
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0496-next-greater-element-i) |
 ## Brainteaser
 |  |
