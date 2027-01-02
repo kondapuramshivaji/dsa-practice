@@ -28,6 +28,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0013-roman-to-integer) |
+| [0058-length-of-last-word](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/kondapuramshivaji/dsa-practice/tree/master/0412-fizz-buzz) |
